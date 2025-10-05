@@ -1,0 +1,8 @@
+{
+  "name": "Compañeros",
+  "description": "Chatea con tus compañeros",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
